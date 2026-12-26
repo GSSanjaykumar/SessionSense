@@ -25,13 +25,11 @@ env/
 .DS_Store
 *.tmp
 
-# Dataset files
-data/
+# Root-level dataset files
+/data/
 
-# Trained model artifacts
-models/
-*.pth
-*.pkl
+# Root-level trained model artifacts
+/models/
 
 # Generated evaluation outputs
 reports/*.csv
