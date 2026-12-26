@@ -16,20 +16,25 @@ env/
 .vscode/
 .idea/
 
-# Environment variables
+# Environment variables and secrets
 .env
+.env.*
 
 # Logs and temporary files
 *.log
 .DS_Store
+*.tmp
 
 # Dataset files
 data/
 
-# Trained model files
+# Trained model artifacts
 models/
 *.pth
 *.pkl
 
-# Python environments
-.venv/
+# Generated evaluation outputs
+reports/*.csv
+
+# OS files
+Thumbs.db
