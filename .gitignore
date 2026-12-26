@@ -1,0 +1,35 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Logs and temporary files
+*.log
+.DS_Store
+
+# Dataset files
+data/
+
+# Trained model files
+models/
+*.pth
+*.pkl
+
+# Python environments
+.venv/
